@@ -1,5 +1,5 @@
-#Aim of the project 
-The aim is to identify the genes that contribute to the growth of E. faecium in human blood by transcriptome profiling (RNA-seq) and high throughput transposon mutant library sequencing approach (Tn-seq)
+# Aim of the project 
+To identify the genes that contribute to the growth of E. faecium in human blood by transcriptome profiling (RNA-seq) and high throughput transposon mutant library sequencing approach (Tn-seq)
 # Questions to be answered in the research 
 Does E. faecium E745 gene express more in rich medium or in human serum?
 What are the essential genes that contribute to survival and growth of E. faecium E745 in human serum? 
