@@ -805,9 +805,9 @@ Day | Hours | Process | Status | Data Type | Software | Estimated Time
 9/4 | 2 | Assembly evaluation | completed | Assembled   genome | Quast       MUMmerplot       Busco | 15 min (1 core)   5 min (1 core)   30 min (2 cores)
 9/4 | 30min | Genome    Annotation | completed | Assembled   genome | Prokka | 10 min (1 core)
 10/4 | 2 | Mapping reads | completed | RNA-Seq Reads + Assembled   Genome       Tn-Seq Raw reads + Assembled   genome | BWA                           Bowtie | paired end reads): ~ 40 min (1 core)               single reads): < 20 min (1 core)
-10/4 | 8 | Differential   Expression   Read Counting   Compare reads. |   | Paired end reads   single reads | Htseq               Deseq2   (R library) | ~ 2-7 h (1 core)       < 10 min (1 core)
-11/4 | 1 | Gene identification of from Tn-Seq data |   | Tn-Seq reads | Transit   (Python package) | 1 h
-11/4 | 30 min | Genome Visualization |   | --- | Integrative genomics viewer (IGV | 30min
+10/4 | 8 | Differential   Expression   Read Counting   Compare reads. | completed | Paired end reads   single reads | Htseq               Deseq2   (R library) | ~ 2-7 h (1 core)       < 10 min (1 core)
+11/4 | 1 | Gene identification of from Tn-Seq data | completed | Tn-Seq reads | Transit   (Python package) | 1 h
+11/4 | 30 min | Genome Visualization | completed | --- | Integrative genomics viewer (IGV | 30min
 
 
 
@@ -815,4 +815,5 @@ Day | Hours | Process | Status | Data Type | Software | Estimated Time
 </body>
 
 </html>
+
 
