@@ -1,3 +1,5 @@
+# paper_!
+
 # Aim of the project 
 To identify the genes that contribute to the growth of E. faecium in human blood by transcriptome profiling (RNA-seq) and high throughput transposon mutant library sequencing approach (Tn-seq)
 # Questions to be answered in the research 
