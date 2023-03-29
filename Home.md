@@ -5,7 +5,7 @@ Does E. faecium E745 gene express more in rich medium or in human serum?
 What are the essential genes that contribute to survival and growth of E. faecium E745 in human serum? 
 # Analyses to be performed to answer the questions
 ![image](https://user-images.githubusercontent.com/128709763/228521078-a612cfbc-7598-48c3-b404-9dd14a712cb5.png)
-#Time plan
+# #Time plan
 
 Day | Hours | Process | Status | Data Type | Software | Estimated Time
 -- | -- | -- | -- | -- | -- | --
@@ -21,6 +21,8 @@ Day | Hours | Process | Status | Data Type | Software | Estimated Time
 11/4 | 1 | Gene identification of from Tn-Seq data | completed | Tn-Seq reads | Transit   (Python package) | 1 h
 11/4 | 30 min | Genome Visualization | completed | --- | Integrative genomics viewer (IGV | 30min
 
+# Data Management plan
+![Capture](https://user-images.githubusercontent.com/128709763/228559881-65ea286d-1971-4666-b5ef-92802600b760.PNG)
 
 
 
