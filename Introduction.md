@@ -1,0 +1,2 @@
+Enterococci are mutualistic of the gastrointestinal tract of humans and animals. However some  species such as E. faecium and E. faecalis, are known to cause hospital-acquired infections in immunocompromised patients. Over the last two decades E. faecium has come out as the main cause of
+hospital-acquired infections.
