@@ -40,5 +40,7 @@ I then run FASTQC after trimming.
 
 The quality passed except for Sequence Length Distribution got warning 
 
+The data were already trimmed and all the reads had length ranging from 89 to 90. After trimming now we have reads of different length ranging from 53 to 90. This is not good for the downstream analysis. Reads should have uniform length and not widely varying lengths
+
 
 
