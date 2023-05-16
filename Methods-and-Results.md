@@ -134,6 +134,11 @@ I conducted two assembly using Canu for long reads from PacBio and Nanopore also
 SPAdes resulted into 19 contigs and N50 equal to 485854bp and L50 equal to 3.
 The Canu assembly is similar to the public one, in our assembly we got a chromosomal sequence 2775856 nt while in public one they got chromosomal sequence of 2,765,010 nt 
 
+### MUMmerplot
+![mummer](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/464d2596-0832-447b-b670-2e580d48f3df)
+
+The red lines represent synteny segment of conservation between the reference and assembled genome while the blue lines represent inversion between two genomes.
+
 # Annotation
 Prokka software was used to annotate features (both protein coding regions and RNA genes, i.e. tRNA, rRNA) present on a sequence. The annotation was visualized using Artemis. 
 ###  What types of features are detected by the software? Which ones are more reliable a priori?
