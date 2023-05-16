@@ -66,65 +66,6 @@ I then used Spades for hybrid assemblies (combining short and long reads, i.e. I
 ## **Results**
 
 ### Canu
+![canu](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/8e2fc3ea-ab64-49ec-b5e7-75409dfcc0c2)
 
-All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
-
-Assembly                     faecium.contigs
-# contigs (>= 0 bp)          13             
-# contigs (>= 1000 bp)       13             
-# contigs (>= 5000 bp)       12             
-# contigs (>= 10000 bp)      11             
-# contigs (>= 25000 bp)      6              
-# contigs (>= 50000 bp)      3              
-Total length (>= 0 bp)       3179422        
-Total length (>= 1000 bp)    3179422        
-Total length (>= 5000 bp)    3175915        
-Total length (>= 10000 bp)   3168876        
-Total length (>= 25000 bp)   3083119        
-Total length (>= 50000 bp)   2962638        
-# contigs                    13             
-Largest contig               2775856        
-Total length                 3179422        
-Reference length             2919198        
-GC (%)                       37.78          
-Reference GC (%)             37.88          
-N50                          2775856        
-NG50                         2775856        
-N75                          2775856        
-NG75                         2775856        
-L50                          1              
-LG50                         1              
-L75                          1              
-LG75                         1              
-# misassemblies              190            
-# misassembled contigs       1              
-Misassembled contigs length  2775856        
-# local misassemblies        37             
-# scaffold gap ext. mis.     0              
-# scaffold gap loc. mis.     0              
-# unaligned mis. contigs     6              
-# unaligned contigs          5 + 8 part     
-Unaligned length             580864         
-Genome fraction (%)          84.982         
-Duplication ratio            1.047          
-# N's per 100 kbp            0.00           
-# mismatches per 100 kbp     392.86         
-# indels per 100 kbp         24.63          
-Largest alignment            137651         
-Total aligned length         2596655        
-NA50                         24553          
-NGA50                        28323          
-NA75                         4043           
-NGA75                        10360          
-LA50                         32             
-LGA50                        28             
-LA75                         92             
-LGA75                        66             
-
-
-
-
-
-
-
-
+### SPAdes
