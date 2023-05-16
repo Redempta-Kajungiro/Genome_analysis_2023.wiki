@@ -16,11 +16,13 @@ The quality score was above 28 phred quality score, indicating a better base cal
 ![image](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/879bb377-2592-404f-adb4-20dba017ce95)
 
 There was no difference between the four bases. We had same proportion of each of the four bases and was constant over the length of the read with T-A and C-G, the lines are parallel with each other.
+
 **Sequence Duplication Levels**
 
 ![image](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/cbcb7f2f-74b6-488c-b555-40caabf88745)
 
 The reads had a low % of duplication. A low level of duplication may indicate a very high level of coverage of the target sequence.
+
 **Sequence GC content**
 
 ![image](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/898d07b2-e110-4b23-92b3-5e58c18b28f0)
