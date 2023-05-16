@@ -144,4 +144,19 @@ Prokka software was used to annotate features (both protein coding regions and R
 
 ![each features](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/c8870cc0-bf9c-41f3-9dff-1ce36ca69918)
 
+The author detected 3217 CDS.
+
+### Why is it more difficult to do the functional annotation in eukaryotic genomes?
+Because of the larger size of eukaryotic genomes contain more genes and non-coding regions which includes regulatory elements, such as promoters, enhancers, and non-coding RNAs, which play crucial roles in gene expression regulation.
+### How many genes are annotated as ‘hypothetical protein’? Why is that so? 
+1410 proteins as were annotated as hypothetical protein. Hypothetical proteins are protein coding genes that have been identified but their characteristics and function are not yet known. 
+When a gene is identified but lacks significant similarity to known proteins, or lacks functional annotations based on existing databases, it is annotated as a hypothetical protein.
+### How would you tackle that problem?
+First search for similarity using BLAST for already known sequence function or search for conserved domain or motif for specific function. For BLAST go for a low E/value and similarity identical above 90 and the query covers all the protein submitted.
+Secondly, use different model such as homology model to predict secondary structure of protein, this may give potential ligand binding sites and interaction interfaces.
+Lastly, you can conduct laboratory experiments to characterize the hypothetical protein, such as protein expression to determine its interactions with other molecules, and potential roles in cellular processes.
+### How can you evaluate the quality of the obtained functional annotation?
+Not so good because of many hypothetical proteins, might be experimental errors or poor experiment which have led to the wrong annotation. 
+
+
 
