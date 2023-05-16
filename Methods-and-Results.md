@@ -140,6 +140,13 @@ Prokka software was used to annotate features (both protein coding regions and R
 
 ![Features](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/6126b66d-0981-4d11-bb0e-b68e3f246b9c)
 
+## How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
-
+organism: Enterococcus species strain 
+contigs: 13
+bases: 3179422
+CDS: 3213
+rRNA: 20
+tRNA: 85
+tmRNA: 1
 
