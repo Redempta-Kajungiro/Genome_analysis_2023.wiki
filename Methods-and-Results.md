@@ -205,3 +205,10 @@ The blue line shows where the DNA is the reverse complimented (an inversion) bet
 Synteny – look into region that are shared between genomes look at the big blocks 
 White triangles are characteristics of genes being inserted or deleted between the genomes
 
+# Mapping
+Aligning reads against a reference can be something you want to do either to determine the reads coverage, to improve or correct an assembly, or to account for differential expression of certain genes. Since we are dealing with bacteria in our project, I used BWA for mapping of RNA Seq reads against the assembled genome.
+BWA is a package for mapping low-divergent sequences against a reference genome, as long as they do not contain an exon-intron structure. 
+
+
+
+
