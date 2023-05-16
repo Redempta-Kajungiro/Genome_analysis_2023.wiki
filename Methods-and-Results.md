@@ -153,6 +153,17 @@ Prokka software was used to annotate features (both protein coding regions and R
 ![each features](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/c8870cc0-bf9c-41f3-9dff-1ce36ca69918)
 
 The author detected 3217 CDS.
+  
+Plasmid name | Size (bp) | Accession number
+-- | -- | --
+Chromosome | 2775856 |  
+rep17 | 16563 | AF507977
+rep1 | 40010 | AF007787
+repUS7 | 14316 | AB206333
+repUS15 | 47809 | CP004064
+rep29 | 15457 | Aus0085
+
+The author detected 6 plasmids. Using plasmidfinder and Blastn I detected 5 plasmids.
 
 ### Why is it more difficult to do the functional annotation in eukaryotic genomes?
 Because of the larger size of eukaryotic genomes contain more genes and non-coding regions which includes regulatory elements, such as promoters, enhancers, and non-coding RNAs, which play crucial roles in gene expression regulation.
@@ -166,5 +177,31 @@ Lastly, you can conduct laboratory experiments to characterize the hypothetical 
 ### How can you evaluate the quality of the obtained functional annotation?
 Not so good because of many hypothetical proteins, might be experimental errors or poor experiment which have led to the wrong annotation. 
 
+# Homology search
+Sequence homology shows us how similar two or more organisms are by comparing them at the gene or protein level.
+● Blastn is a local alignment algorithm included in BLAST that allows you to compare a
+nucleotide query against a database, or two nucleotide sequences against each
+other. It can be used from a single gene to the entire genome.
+### How relevant is the output format that you choose?
+ The output format depends on your choice regarding specific requirement of the analysis. For example, if you want a fast BLAST, save time or quick overview of top hits.  But also, you can choose different format such FASTA file format for further analysis or you can choose output format that will enable you to have a good view of the results. 
+### How do the resulting hits vary when you change the minimum e-value?
+The e-value in BLAST represents the expected number of hits with similar or better alignment scores that would occur by chance alone. A lower e-value threshold will produce more more significant hits, highly similarity sequence compared to higher e-value which result into less significant matches. 
+### How is the alignment score calculated?
+The alignment score in BLAST is calculated using a scoring matrix, such as the BLOSUM matrices, which assign scores to nucleotide or amino acid substitutions based on their frequencies in known alignments. By aligning query sequence against subject sequence positive scores are for matches and negative scores for mismatches and gaps. The alignment score reflects the overall similarity and quality of the alignment between the query and subject sequences.
+### How important is the number of threads when you blast against a database, or against a particular sequence?
+ Number of threads specify the number of CPUs to be used during the search. 
+The number of threads can affect the speed and efficiency of the search. The optimal number of threads to use depends on the computational resources available, how big the database and the query. Using high number of threads accelerate the search by allowing BLAST to distribute the workload across the cores.
+## Blast 
+I blasted assembled genome against reference genome
 
+## Result
+
+Artemis_ACT
+
+![Homology_search](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/a21857e8-fe07-49b7-9566-0ed42f6f2345)
+
+The red color shows homology
+The blue line shows where the DNA is the reverse complimented (an inversion) between two genomes
+Synteny – look into region that are shared between genomes look at the big blocks 
+White triangles are characteristics of genes being inserted or deleted between the genomes
 
