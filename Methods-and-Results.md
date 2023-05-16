@@ -116,6 +116,8 @@ Based on contiguity long contigs are better than short contigs
 Improved assembly using Pilon
 ![improved](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/2d1ae140-8188-42a5-94d8-aea0ce649b10)
 
+The improved contigs was much more similar to Canu assembler results
+
 ###  What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly?
 
 **N50:** length for which the collection of all contigs of that length or longer covers at least 50% of assembly length.
@@ -214,6 +216,7 @@ I used samtools flagstat command to  provide statistics on the alignment flags o
      `module load bioinfo-tools`
      `module load samtools/1.17`
     `samtools flagstat trim_paired_ERR1797972.bam > ouput`
+     #Number of Mapped reads
     `samtools view -F 0x04 -c trim_paired_ERR1797972.bam`
 
 ### What percentage of your reads map back to your contigs? Why do you think that is?
