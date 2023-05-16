@@ -17,9 +17,6 @@ The quality score was above 28 phred quality score, indicating a better base cal
 
 
 
-
-
-
 There was no difference between the four bases. We had same proportion of each of the four bases and was constant over the length of the read with T-A and C-G, the lines are parallel with each other.
 
 ### **Sequence Duplication Levels**
@@ -66,14 +63,14 @@ TRAILING: Cut bases off the end of a read, if below a threshold quality
 
  I used Canu assembler for long-reads (Nanopore + PacBio)
   module load bioinfo-tools canu/2.2
-  #Assembling nanopore and pacbio using Canu
-  canu \
- -p faecium -d faecium-mix_canu \
- -pacbio ${INPUT_PACBIO}/*.subreads.fastq.gz \
-  maxThreads=4 \
-  genomeSize=3.4m \
-  useGrid=false \
- -nanopore ${INPUT_NANOPORE}/E745_all.fasta.gz
+     #Assembling nanopore and pacbio using Canu
+     canu \
+     -p faecium -d faecium-mix_canu \
+     -pacbio ${INPUT_PACBIO}/*.subreads.fastq.gz \
+      maxThreads=4 \
+      genomeSize=3.4m \
+      useGrid=false \
+      -nanopore ${INPUT_NANOPORE}/E745_all.fasta.gz
 
 I then used Spades for hybrid assemblies (combining short and long reads, i.e. Illumina + Nanopore)
   #SPADES assembly pacbio or nanopore and illumina eads for gap closure and repeat resolution
