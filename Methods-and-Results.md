@@ -69,3 +69,6 @@ I then used Spades for hybrid assemblies (combining short and long reads, i.e. I
 ![canu](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/8e2fc3ea-ab64-49ec-b5e7-75409dfcc0c2)
 
 ### SPAdes
+
+![SPAdes](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/e561a7aa-67ec-4eee-85eb-247e96a5dc5f)
+
