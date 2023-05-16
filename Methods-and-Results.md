@@ -58,10 +58,17 @@ LEADING: Cut bases off the start of a read, if below a threshold quality
 TRAILING: Cut bases off the end of a read, if below a threshold quality
 
 **DNA assembly**
- I used Canu assembler for long-read Nanopore + PacBio
 
-I then used Spades for hybrid assemblies
-(combining short and long reads, i.e. Illumina + Nanopore
+ I used Canu assembler for long-reads (Nanopore + PacBio)
+
+I then used Spades for hybrid assemblies (combining short and long reads, i.e. Illumina + Nanopore)
+
+## **Results**
+
+Canu
+
+
+
 
 
 
