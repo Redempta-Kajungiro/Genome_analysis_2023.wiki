@@ -34,3 +34,11 @@ Compared to theoretical distribution, GC count per read followed a normal distri
 Most sequencing technologies produce reads that have deteriorating quality towards the 3’-end and some towards the 5’-end. Another factor which can affect sequencing reads is the presence of sequencing adapters in the datasets.
 I used Trimmomatic to trim each read individually down to the good quality part to keep the bad part from interfering with downstream applications.
 
+I then run FASTQC after trimming.
+
+![image](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/f85de31c-f03c-43ae-91e4-d98000f4a9d8)
+
+The quality passed except for Sequence Length Distribution got warning 
+
+
+
