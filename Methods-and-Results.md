@@ -65,8 +65,23 @@ TRAILING: Cut bases off the end of a read, if below a threshold quality
 # **DNA assembly**
 
  I used Canu assembler for long-reads (Nanopore + PacBio)
+  module load bioinfo-tools canu/2.2
+  #Assembling nanopore and pacbio using Canu
+  canu \
+ -p faecium -d faecium-mix_canu \
+ -pacbio ${INPUT_PACBIO}/*.subreads.fastq.gz \
+  maxThreads=4 \
+  genomeSize=3.4m \
+  useGrid=false \
+ -nanopore ${INPUT_NANOPORE}/E745_all.fasta.gz
 
 I then used Spades for hybrid assemblies (combining short and long reads, i.e. Illumina + Nanopore)
+  #SPADES assembly pacbio or nanopore and illumina eads for gap closure and repeat resolution
+   spades.py -1 ${INPUT_ILLUMINA}/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz -2 ${INPUT_ILLUMINA}/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz \
+    --nanopore ${INPUT_NANOPORE}/E745_all.fasta.gz \
+    -o ${OUTPUT_FILE}/spades_output
+
+
 
 ## **Results**
 
@@ -105,7 +120,7 @@ K-mers are nucleotides in a DNA sequence of length k. The size of k-mers to use 
 ### What is this step doing?
 The correction step will improve the accuracy of bases in reads by first comparing to the reference genome and detect errors such base-calling errors and then error correction using error correction algorithm. 
 ### How different do different assemblers perform for the same data?
-     Canu assembler performed better than Spades assembler. 
+Canu assembler performed better than Spades assembler. 
 Canu resulted into 13 contigs and N50 = 2775856, while Spades resulted into 19 contigs and N50= 485854. 
 Based on contiguity long contigs are better than short contigs 
 
