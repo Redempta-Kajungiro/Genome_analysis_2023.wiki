@@ -27,7 +27,11 @@ The reads had a low % of duplication. A low level of duplication may indicate a 
 
 ![image](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/898d07b2-e110-4b23-92b3-5e58c18b28f0)
 
-Compared to theoretical distribution, GC count per read followed a normal distribution indicating a uniform GC content for all reads
+Compared to theoretical distribution, GC count per read followed a normal distribution indicating a uniform GC content for all reads.
+
+**Sequence length distribution**
+
+![image](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/1e103aaa-d59b-4b07-a99e-721bd88ccbbd)
 
 **Reads preprocessing**
 
@@ -40,7 +44,18 @@ I then run FASTQC after trimming.
 
 The quality passed except for Sequence Length Distribution got warning 
 
+320 reads have been discarded after trimming
+
 The data were already trimmed and all the reads had length ranging from 89 to 90. After trimming now we have reads of different length ranging from 53 to 90. This is not good for the downstream analysis. Reads should have uniform length and not widely varying lengths
+
+Trimmomatic uses sliding windows along with quality and length thresholds to determine when quality is sufficiently low to trim the 3’-end of
+reads and also determines when the quality is sufficiently high enough to trim the 5’-end of reads. It will also discard reads based upon a length threshold.
+
+SLIDINGWINDOW: Performs a sliding window trimming approach. It starts scanning at the 5‟ end and clips the read once the average quality within the window falls below a threshold.
+
+LEADING: Cut bases off the start of a read, if below a threshold quality 
+
+TRAILING: Cut bases off the end of a read, if below a threshold quality
 
 
 
