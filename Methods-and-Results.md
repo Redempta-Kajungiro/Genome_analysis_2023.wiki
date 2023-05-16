@@ -105,7 +105,7 @@ K-mers are nucleotides in a DNA sequence of length k. The size of k-mers to use 
 ### What is this step doing?
 The correction step will improve the accuracy of bases in reads by first comparing to the reference genome and detect errors such base-calling errors and then error correction using error correction algorithm. 
 ### How different do different assemblers perform for the same data?
-Canu assembler performed better than Spades assembler. 
+     Canu assembler performed better than Spades assembler. 
 Canu resulted into 13 contigs and N50 = 2775856, while Spades resulted into 19 contigs and N50= 485854. 
 Based on contiguity long contigs are better than short contigs 
 
