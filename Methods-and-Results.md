@@ -46,7 +46,7 @@ The quality passed except for Sequence Length Distribution got warning
 
 320 reads have been discarded after trimming
 
-The data were already trimmed and all the reads had length ranging from 89 to 90. After trimming now we have reads of different length ranging from 53 to 90. This is not good for the downstream analysis. Reads should have uniform length and not widely varying lengths
+The data were already trimmed and all the reads had length ranging from 89 to 90. After trimming now we have reads of different length ranging from 53 to 90. This is not good for the downstream analysis. Reads should have uniform length and not widely varying lengths as this will negatively impact assembles, mapping, and other downstream analyses
 
 Trimmomatic uses sliding windows along with quality and length thresholds to determine when quality is sufficiently low to trim the 3’-end of
 reads and also determines when the quality is sufficiently high enough to trim the 5’-end of reads. It will also discard reads based upon a length threshold.
@@ -56,6 +56,15 @@ SLIDINGWINDOW: Performs a sliding window trimming approach. It starts scanning a
 LEADING: Cut bases off the start of a read, if below a threshold quality 
 
 TRAILING: Cut bases off the end of a read, if below a threshold quality
+
+**DNA assembly**
+ I used Canu assembler for long-read Nanopore + PacBio
+
+I then used Spades for hybrid assemblies
+(combining short and long reads, i.e. Illumina + Nanopore
+
+
+
 
 
 
