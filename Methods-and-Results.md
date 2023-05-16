@@ -95,7 +95,7 @@ K-mers are nucleotides in a DNA sequence of length k. The size of k-mers to use 
 •	 During assembly a lower k-mer size will decrease the amount of edges stored in the graph thus decrease the amount of space required to store DNA sequence
 ### Problems of small kmer
 •	Using small k-mer size may cause ambiguities during genome assembly because may not be able to uniquely map repetitive regions in the genome. This results in many unrelated sequences composed of the same k-mers.
-     Benefits of a big k-mer
+###  Benefits of a big k-mer
 •	With big k-mer there is the chance of avoiding the problem of repeats, since big k-mers are less prone to random matches. 
 •	But also, big k-mers generate different fragments for exiting variants and this is likely to span larger structural variations such as insertions, deletions and chromosome rearrangements in the genome, which increases assembly size. 
 ### Problems of a big k-mer
@@ -103,7 +103,7 @@ K-mers are nucleotides in a DNA sequence of length k. The size of k-mers to use 
 
 ### Some assemblers can include a read-correction step before doing the assembly.
 ### What is this step doing?
-       The correction step will improve the accuracy of bases in reads by first comparing to the reference genome and detect errors such base-calling errors and then error correction using error correction algorithm. 
+The correction step will improve the accuracy of bases in reads by first comparing to the reference genome and detect errors such base-calling errors and then error correction using error correction algorithm. 
 ### How different do different assemblers perform for the same data?
 Canu assembler performed better than Spades assembler. 
 Canu resulted into 13 contigs and N50 = 2775856, while Spades resulted into 19 contigs and N50= 485854. 
