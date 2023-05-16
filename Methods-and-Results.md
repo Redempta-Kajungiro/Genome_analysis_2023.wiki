@@ -136,17 +136,12 @@ The Canu assembly is similar to the public one, in our assembly we got a chromos
 
 # Annotation
 Prokka software was used to annotate features (both protein coding regions and RNA genes, i.e. tRNA, rRNA) present on a sequence. The annotation was visualized using Artemis. 
-## What types of features are detected by the software? Which ones are more reliable a priori?
+###  What types of features are detected by the software? Which ones are more reliable a priori?
 
 ![Features](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/6126b66d-0981-4d11-bb0e-b68e3f246b9c)
 
-## How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
+ ### How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 
-organism: Enterococcus species strain 
-contigs: 13
-bases: 3179422
-CDS: 3213
-rRNA: 20
-tRNA: 85
-tmRNA: 1
+![each features](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/c8870cc0-bf9c-41f3-9dff-1ce36ca69918)
+
 
