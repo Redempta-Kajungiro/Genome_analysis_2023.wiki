@@ -62,24 +62,9 @@ TRAILING: Cut bases off the end of a read, if below a threshold quality
 # **DNA assembly**
 
  I used Canu assembler for long-reads (Nanopore + PacBio)
-  module load bioinfo-tools canu/2.2
-     #Assembling nanopore and pacbio using Canu
-     canu \
-     -p faecium -d faecium-mix_canu \
-     -pacbio ${INPUT_PACBIO}/*.subreads.fastq.gz \
-      maxThreads=4 \
-      genomeSize=3.4m \
-      useGrid=false \
-      -nanopore ${INPUT_NANOPORE}/E745_all.fasta.gz
 
 I then used Spades for hybrid assemblies (combining short and long reads, i.e. Illumina + Nanopore)
-  #SPADES assembly pacbio or nanopore and illumina eads for gap closure and repeat resolution
-   spades.py -1 ${INPUT_ILLUMINA}/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz -2 ${INPUT_ILLUMINA}/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz \
-    --nanopore ${INPUT_NANOPORE}/E745_all.fasta.gz \
-    -o ${OUTPUT_FILE}/spades_output
-
-
-
+ 
 ## **Results**
 
 ### Canu
@@ -120,6 +105,29 @@ The correction step will improve the accuracy of bases in reads by first compari
 Canu assembler performed better than Spades assembler. 
 Canu resulted into 13 contigs and N50 = 2775856, while Spades resulted into 19 contigs and N50= 485854. 
 Based on contiguity long contigs are better than short contigs 
+
+# Assembly evaluation
+## ● QUAST was used for evaluating the quality of genome assemblies by computing various metrics
+## ●MUMmerplot was used for  comparing two aligned assembled genome and reference genome of the similarities between them.
+## Pilon was used to fix  misassemblies to improve draft assemblies. It attempts to make improvements to the input genome, including: Single base differences, Small Indels, Larger Indels or block substitution events Gap 
+## Results
+Improved assembly using Pilon
+![improved](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/2d1ae140-8188-42a5-94d8-aea0ce649b10)
+
+###  What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? 
+**N50:** length for which the collection of all contigs of that length or longer covers at least 50% of assembly length.
+**N90:** is the contig length such that using longer, or equal length produces 90%of the bases of the assembly.
+**Longest contig**: Long contigs are better than short contigs as long contigs give more information about the structure of the genome than short contigs. 
+**Completeness:** The assembly must be complete with few regions missing from the assembly 
+## How does your assembly compare with the reference assembly? What can have caused the differences?
+Artemis ACT revealed synteny between the assembly genome and the reference assembly, there was a big block of homology (red line) shared between genomes.
+But also, there was an inversion between the genomes (blue line) showing where the DNA is reverse complemented. Moreover, there were white triangles between the genomes which indicate that genes being inserted or deleted between the genomes.
+## Why do you think your assembly is better/worse than the public one?
+I conducted two assembly using Canu for long reads from PacBio and Nanopore also I used SPAdes for short reads from Illumina and long reads from Nanopore. The assembly by Canu was better, it resulted into 13 contigs and one contig covering the entire 2775856 Mbp chromosome, which equal to N50.
+SPAdes resulted into 19 contigs and N50 equal to 485854bp and L50 equal to 3.
+The Canu assembly is similar to the public one, in our assembly we got a chromosomal sequence 2775856 nt while in public one they got chromosomal sequence of 2,765,010 nt 
+
+
 
 
 
