@@ -107,9 +107,9 @@ Canu resulted into 13 contigs and N50 = 2775856, while Spades resulted into 19 c
 Based on contiguity long contigs are better than short contigs 
 
 # Assembly evaluation
-## ● QUAST was used for evaluating the quality of genome assemblies by computing various metrics
-## ●MUMmerplot was used for  comparing two aligned assembled genome and reference genome of the similarities between them.
-## Pilon was used to fix  misassemblies to improve draft assemblies. It attempts to make improvements to the input genome, including: Single base differences, Small Indels, Larger Indels or block substitution events Gap 
+● QUAST was used for evaluating the quality of genome assemblies by computing various metrics
+●MUMmerplot was used for  comparing two aligned assembled genome and reference genome of the similarities between them.
+●Pilon was used to fix  misassemblies to improve draft assemblies. It attempts to make improvements to the input genome, including: Single base differences, Small Indels, Larger Indels or block substitution events Gap 
 ## Results
 Improved assembly using Pilon
 ![improved](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/2d1ae140-8188-42a5-94d8-aea0ce649b10)
