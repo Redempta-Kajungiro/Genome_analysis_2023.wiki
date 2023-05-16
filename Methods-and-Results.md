@@ -34,24 +34,3 @@ Compared to theoretical distribution, GC count per read followed a normal distri
 Most sequencing technologies produce reads that have deteriorating quality towards the 3’-end and some towards the 5’-end. Another factor which can affect sequencing reads is the presence of sequencing adapters in the datasets.
 I used Trimmomatic to trim each read individually down to the good quality part to keep the bad part from interfering with downstream applications.
 
-`#Load module`
-`module load bioinfo-tools`
-`module load trimmomatic/0.39`
-`module load FastQC/0.11.9`
-`#Read Quality Control`
-
-`#Trim data`
-`trimmomatic PE -phred33 \`
-`-threads 2 \`
-`$INPUT_DIR/E745-1.L500_SZAXPI015146-56_1_clean.fq.gz \`
-`$INPUT_DIR/E745-1.L500_SZAXPI015146-56_2_clean.fq.gz \`
-`$OUTPUT_DIR/E745-1.L500_SZAXPI015146-56_1_trimmed_R1.fastq \`
-`$OUTPUT_DIR/E745-1.L500_SZAXPI015146-56_1_trimmed_U1.fastq \`
-`$OUTPUT_DIR/E745-1.L500_SZAXPI015146-56_2_trimmed_R2.fastq \`
-`$OUTPUT_DIR/E745-1.L500_SZAXPI015146-56_2_trimmed_U2.fastq \`
-`ILLUMINACLIP:/sw/apps/bioinfo/trimmomatic/0.39/rackham/adapters/TruSeq3-PE.fa:2:30:10 \`
-`LEADING:20 TRAILING:20 SLIDINGWINDOW:4:15 MINLEN:36 \`
-
-`##Run fastqc again on the filtered reads using FASTQC`
-`fastqc $OUTPUT_DIR/E745-1.L500_SZAXPI015146-56_1_trimmed_R1.fastq $OUTPUT_DIR/E745-1.L500_SZAXPI015146-56_2_trimmed_R2.fastq`
-                                                                                   ```
