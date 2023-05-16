@@ -107,18 +107,25 @@ Canu resulted into 13 contigs and N50 = 2775856, while Spades resulted into 19 c
 Based on contiguity long contigs are better than short contigs 
 
 # Assembly evaluation
-● QUAST was used for evaluating the quality of genome assemblies by computing various metrics
-●MUMmerplot was used for  comparing two aligned assembled genome and reference genome of the similarities between them.
-●Pilon was used to fix  misassemblies to improve draft assemblies. It attempts to make improvements to the input genome, including: Single base differences, Small Indels, Larger Indels or block substitution events Gap 
+**● QUAST** was used for evaluating the quality of genome assemblies by computing various metrics
+
+**●MUMmerplot** was used for  comparing two aligned assembled genome and reference genome of the similarities between them.
+
+**●Pilon** was used to fix  misassemblies to improve draft assemblies. It attempts to make improvements to the input genome, including: Single base differences, Small Indels, Larger Indels or block substitution events Gap 
 ## Results
 Improved assembly using Pilon
 ![improved](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/2d1ae140-8188-42a5-94d8-aea0ce649b10)
 
-###  What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? 
+###  What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly?
+
 **N50:** length for which the collection of all contigs of that length or longer covers at least 50% of assembly length.
+
 **N90:** is the contig length such that using longer, or equal length produces 90%of the bases of the assembly.
+
 **Longest contig**: Long contigs are better than short contigs as long contigs give more information about the structure of the genome than short contigs. 
+
 **Completeness:** The assembly must be complete with few regions missing from the assembly 
+
 ## How does your assembly compare with the reference assembly? What can have caused the differences?
 Artemis ACT revealed synteny between the assembly genome and the reference assembly, there was a big block of homology (red line) shared between genomes.
 But also, there was an inversion between the genomes (blue line) showing where the DNA is reverse complemented. Moreover, there were white triangles between the genomes which indicate that genes being inserted or deleted between the genomes.
