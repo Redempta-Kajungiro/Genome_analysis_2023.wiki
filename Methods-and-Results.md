@@ -209,6 +209,14 @@ White triangles are characteristics of genes being inserted or deleted between t
 Aligning reads against a reference can be something you want to do either to determine the reads coverage, to improve or correct an assembly, or to account for differential expression of certain genes. Since we are dealing with bacteria in our project, I used BWA for mapping of RNA Seq reads against the assembled genome.
 BWA is a package for mapping low-divergent sequences against a reference genome, as long as they do not contain an exon-intron structure. 
 
+I used samtools flagstat command to  provide statistics on the alignment flags of the reads in the BAM file, including the total number of reads and mapped reads
+   `module load bioinfo-tools`
+   `module load samtools/1.17`
+   `samtools flagstat trim_paired_ERR1797972.bam > ouput`
+    samtools view -F 0x04 -c trim_paired_ERR1797972.bam
 
+### What percentage of your reads map back to your contigs? Why do you think that is?
+ 
+![mapes](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/711d2a45-e206-42c4-88db-9c6ad129b45c)
 
-
+ 
