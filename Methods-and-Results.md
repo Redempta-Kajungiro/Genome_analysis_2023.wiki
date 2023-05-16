@@ -223,4 +223,7 @@ I used samtools flagstat command to  provide statistics on the alignment flags o
  
 ![mapes](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/711d2a45-e206-42c4-88db-9c6ad129b45c)
 
+
+
+
  
