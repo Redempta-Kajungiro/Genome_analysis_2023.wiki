@@ -232,6 +232,16 @@ After mapping RNA reads to a reference, i counted reads mapped to genes using **
 ### What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
 
 # Differential Expression (DESeq2)
+
+summary of differential gene expression with adjusted p value cut-off at 0.001
+
+![expression summary](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/5acfbf9c-b59b-4edf-9d5d-da8fd41ad09d)
+
+### MA plot
+
+![Rplot01](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/546ca748-9cb0-4d44-9574-0d80f1ef1ac4)
+
+An MA plot with a high number of data points falling above the one threshold on the y-axis would indicate a more significant number of genes being upregulated, while more below −1 would indicate high levels of downregulation in genes.
 ### If your expression results differ from those in the published article, why could it be?
 
 > sum(res001$padj < 0.001, na.rm=TRUE)
@@ -242,7 +252,8 @@ After mapping RNA reads to a reference, i counted reads mapped to genes using **
     531
 My results showed that 531 gene was significantly expressed between between cultures at (q < 0.001 and a fold
 change in expression of >2) while in the published article 860 genes exhibited significantly (q < 0.001 and a fold
-change in expression of >2 between cultures grown in BHI versus heat-inactivated serum) different
+change in expression of >2 between cultures grown in BHI versus heat-inactivated serum) different.
+The difference could be due to different in tools used for analysis
 
 ### What effect and implications has the p-value selection in the expression results?
 
