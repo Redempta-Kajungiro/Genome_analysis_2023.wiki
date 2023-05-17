@@ -268,31 +268,29 @@ results function of DESeq automatically performs independent filtering based on 
 
 In RNA-seq analysis , purL (HHPPMOJD_02620) gene which plays a role in purine biosynthesis was among the most upregulated gene in E. faecium E745 upon growth in human serum and downregulated in rich medium BHI
 
+### Annotation of those genes in the gff file by prokka
 
 locus_tag | gene | product | GO terms
 -- | -- | -- | --
-HHPPMOJD_00077 | ptsI | Phosphoenolpyruvate-protein   phosphotransferase | Biological   process ( Phosphotransferase system)
-HHPPMOJD_00259 | rplL | 50S ribosomal protein   L7/L12 | Molecular   function
-HHPPMOJD_00260 | rplJ | 50S ribosomal protein   L10 | Molecular   function (Repressor, Ribosomal protein)
+HHPPMOJD_00728 | tuf_1 | Elongation factor Tu | Biological function (polypeptide elongation process of protein   synthesis)
 HHPPMOJD_00458 |   | hypothetical protein |  
-HHPPMOJD_00624 | rpoB | DNA-directed RNA polymerase   subunit beta | Molecular function (Nucleotidyltransferase, Transferase   Biological process (Antibiotic   resistance, Transcription)
-HHPPMOJD_00727 | fus | Elongation factor G | Molecular function (translation   elongation factor activity)
-HHPPMOJD_00728 | tuf_1 | Elongation factor Tu | Biological function (polypeptide   elongation process of protein synthesis)
-HHPPMOJD_00750 | secY | Protein translocase   subunit SecY | Biological   process (Protein transport)
-HHPPMOJD_00757 | rplQ | 50S ribosomal protein   L17 | Molecular   function
-HHPPMOJD_00885 | adhE | Aldehyde-alcohol   dehydrogenase | Molecular   function (Multifunctional enzyme)
-HHPPMOJD_01310 | fba | Fructose-bisphosphate   aldolase | Biological   process (Glycolysis)
-HHPPMOJD_01555 | dppE | Dipeptide-binding   protein DppE | Dipeptide   transport system
-HHPPMOJD_01573 | folT_1 | Folate transporter   FolT | Biological process (Transport of protein   and molecule)
-HHPPMOJD_01759 | gap_1 | Glyceraldehyde-3-phosphate   dehydrogenase | Biological   process (Glycolysis)
-HHPPMOJD_01760 | pgk | Phosphoglycerate   kinase | Biological   process (Glycolysis)
-HHPPMOJD_01762 | eno | Enolase | Biological process (Glycolysis), Transcription, Transcription regulation)
-HHPPMOJD_02146 | argS | Arginine--tRNA ligase | Biological process (Protein biosynthesis)
-HHPPMOJD_02367 | pbp | Beta-lactam-inducible   penicillin-binding protein | Biological   process
-HHPPMOJD_02620 | purL | Phosphoribosylformylglycinamidine   synthase subunit PurL | Biological   process (Purine biosynthesis)
+HHPPMOJD_01310 | fba | Fructose-bisphosphate   aldolase | Biological process (Glycolysis)
+HHPPMOJD_00260 | rplJ | 50S ribosomal protein   L10 | Molecular function (Repressor, Ribosomal protein)
+HHPPMOJD_01759 | gap_1 | Glyceraldehyde-3-phosphate   dehydrogenase | Biological process (Glycolysis)
+HHPPMOJD_00727 | fus | Elongation factor G | Molecular function (translation elongation factor activity)
+HHPPMOJD_01573 | folT_1 | Folate transporter   FolT | Biological process (Transport of protein and   molecule)
+HHPPMOJD_00750 | secY | Protein translocase   subunit SecY | Biological process (Protein transport)
 HHPPMOJD_02990 |   | hypothetical protein |  
+HHPPMOJD_01762 | eno | Enolase | Biological process (Glycolysis), Transcription,   Transcription regulation)
+HHPPMOJD_00077 | ptsI | Phosphoenolpyruvate-protein   phosphotransferase | Biological process ( Phosphotransferase system)
+HHPPMOJD_01555 | dppE | Dipeptide-binding   protein DppE | Dipeptide transport system
+HHPPMOJD_02367 | pbp | Beta-lactam-inducible   penicillin-binding protein | Biological process
+HHPPMOJD_02146 | argS | Arginine--tRNA ligase | Biological process (Protein biosynthesis)
+HHPPMOJD_00757 | rplQ | 50S ribosomal protein   L17 | Molecular function
+HHPPMOJD_00259 | rplL | 50S ribosomal protein   L7/L12 | Molecular function
+HHPPMOJD_02620 | purL | Phosphoribosylformylglycinamidine   synthase subunit PurL | Biological process (Purine biosynthesis)
+HHPPMOJD_01760 | pgk | Phosphoglycerate   kinase | Biological process (Glycolysis)
+HHPPMOJD_00624 | rpoB | DNA-directed RNA   polymerase subunit beta | Molecular function (Nucleotidyltransferase, Transferase
+HHPPMOJD_00885 | adhE | Aldehyde-alcohol   dehydrogenase | Molecular function (Multifunctional enzyme)
 
 
-
-
- 
