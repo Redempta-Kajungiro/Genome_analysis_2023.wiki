@@ -226,12 +226,12 @@ I used samtools flagstat command to  provide statistics on the alignment flags o
 
 reads unmapped:	354055
 
-# Read counting
+# Read counting (HTSeq)
 After mapping RNA reads to a reference, i counted reads mapped to genes using **HTSeq** for looking at the expression of particular genes and doing a differential expression analysis
 
 ### What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
 
-
+# Differential Expression (DESeq2)
 ### If your expression results differ from those in the published article, why could it be?
 
 > sum(res001$padj < 0.001, na.rm=TRUE)
@@ -250,7 +250,6 @@ change in expression of >2 between cultures grown in BHI versus heat-inactivated
 ### Do you need a normalization step? What would you normalize against? Does DESeq do it?
 results function of DESeq automatically performs independent filtering based on the mean of normalized counts for each gene, optimizing the number of genes which will have an adjusted p value below a given FDR cutoff, alpha
 
-### What would you do to increase the statistical power of your expression analysis?
 
 ### Heatmap with the top 20 genes with the largest difference in expression between the two environments (Human serum and rich medium BHI)
 
