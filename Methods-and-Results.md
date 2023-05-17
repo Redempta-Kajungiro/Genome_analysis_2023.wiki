@@ -252,6 +252,11 @@ results function of DESeq automatically performs independent filtering based on 
 
 ### What would you do to increase the statistical power of your expression analysis?
 
+## Heatmap with the top 20 genes with the largest difference in expression between the two environments (Human serum and rich medium BHI)
+
+![Rplot03](https://github.com/kagemulo/Genome_analysis_2023/assets/128709763/7e0243bd-1a05-42b4-9cd6-d290910cfb41)
+
+
 
 
  
