@@ -271,4 +271,32 @@ In RNA-seq analysis , purL gene which plays a role in purine biosynthesis was am
 
 
 
+	
+**locus_tag | gene | product**
+**-- | -- | --**
+HHPPMOJD_00077 | ptsI | Phosphoenolpyruvate-protein phosphotransferase
+HHPPMOJD_00259 | rplL | 50S ribosomal protein L7/L12
+HHPPMOJD_00260 | rplJ | 50S ribosomal protein L10
+**HHPPMOJD_00458 |   | hypothetical protein**
+HHPPMOJD_00624 | rpoB | DNA-directed RNA polymerase subunit beta
+HHPPMOJD_00727 | fus | Elongation factor G
+HHPPMOJD_00728 | tuf_1 | Elongation factor Tu
+HHPPMOJD_00750 | secY | Protein translocase subunit SecY
+HHPPMOJD_00757 | rplQ | 50S ribosomal protein L17
+HHPPMOJD_00885 | adhE | Aldehyde-alcohol dehydrogenase
+HHPPMOJD_01310 | fba | Fructose-bisphosphate aldolase
+HHPPMOJD_01555 | dppE | Dipeptide-binding protein DppE
+HHPPMOJD_01573 | folT_1 | Folate transporter FolT
+HHPPMOJD_01759 | gap_1 | Glyceraldehyde-3-phosphate dehydrogenase
+HHPPMOJD_01760 | pgk | Phosphoglycerate kinase
+HHPPMOJD_01762 | eno | Enolase
+HHPPMOJD_02146 | argS | Arginine--tRNA ligase
+HHPPMOJD_02367 | pbp | Beta-lactam-inducible penicillin-binding protein
+HHPPMOJD_02620 | purL | Phosphoribosylformylglycinamidine synthase subunit PurL
+**HHPPMOJD_02990 |   | hypothetical protein**
+
+
+
+
+
  
