@@ -255,8 +255,6 @@ change in expression of >2) while in the published article 860 genes exhibited s
 change in expression of >2 between cultures grown in BHI versus heat-inactivated serum) different.
 The difference could be due to different in tools used for analysis
 
-### What effect and implications has the p-value selection in the expression results?
-
 ### What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
 ### Do you need a normalization step? What would you normalize against? Does DESeq do it?
 results function of DESeq automatically performs independent filtering based on the mean of normalized counts for each gene, optimizing the number of genes which will have an adjusted p value below a given FDR cutoff, alpha
@@ -292,5 +290,10 @@ HHPPMOJD_02620 | purL | Phosphoribosylformylglycinamidine   synthase subunit Pur
 HHPPMOJD_01760 | pgk | Phosphoglycerate   kinase | Biological process (Glycolysis)
 HHPPMOJD_00624 | rpoB | DNA-directed RNA   polymerase subunit beta | Molecular function (Nucleotidyltransferase, Transferase
 HHPPMOJD_00885 | adhE | Aldehyde-alcohol   dehydrogenase | Molecular function (Multifunctional enzyme)
+
+
+The genes that showed effect on growth of E. faecium in serum included genes that are involved in carbohydrate phosphotransferase system (PTS) (ptsL), protein synthesis (rplL, rplJ) and genes involved in the biosynthesis of purine and pyrimidine nucleotides (purL) and carbohydrate degradation (gap_1, pgk,fba),gene that involves in two metabolic pathways (eno) (conversion of D-2-phosphoglycerate (2PGA) and phosphoenolpyruvate (PEP) in glycolysis and gluconeogenesis).
+purL gene which participates in Phosphotransferase system and  plays a role as a major carbohydrate transport system in bacteria was highly expressed in human serum than rich medium BHI
+
 
 
