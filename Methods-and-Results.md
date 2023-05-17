@@ -233,10 +233,12 @@ After mapping RNA reads to a reference, i counted reads mapped to genes using **
 
 
 ### If your expression results differ from those in the published article, why could it be?
+
 > sum(res001$padj < 0.001, na.rm=TRUE)
    1983
 > sum(res001$padj < 0.001 & abs(res001$log2FoldChange)>2, na.rm=TRUE)
-  My results showed that 531 gene was significantly expressed between between cultures at (q < 0.001 and a fold
+
+My results showed that 531 gene was significantly expressed between between cultures at (q < 0.001 and a fold
 change in expression of >2) while in the published article 860 genes exhibited significantly (q < 0.001 and a fold
 change in expression of >2 between cultures grown in BHI versus heat-inactivated serum) different
 
