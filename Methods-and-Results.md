@@ -229,7 +229,6 @@ reads unmapped:	354055
 # Read counting (HTSeq)
 After mapping RNA reads to a reference, i counted reads mapped to genes using **HTSeq** for looking at the expression of particular genes and doing a differential expression analysis
 
-### What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
 
 # Differential Expression (DESeq2)
 
@@ -255,7 +254,6 @@ change in expression of >2) while in the published article 860 genes exhibited s
 change in expression of >2 between cultures grown in BHI versus heat-inactivated serum) different.
 The difference could be due to different in tools used for analysis
 
-### What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
 ### Do you need a normalization step? What would you normalize against? Does DESeq do it?
 results function of DESeq automatically performs independent filtering based on the mean of normalized counts for each gene, optimizing the number of genes which will have an adjusted p value below a given FDR cutoff, alpha
 
