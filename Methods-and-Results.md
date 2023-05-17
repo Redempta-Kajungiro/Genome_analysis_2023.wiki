@@ -272,12 +272,12 @@ In RNA-seq analysis , purL gene which plays a role in purine biosynthesis was am
 
 
 	
-**locus_tag | gene | product**
-**-- | -- | --**
+locus_tag | gene | product
+-- | -- | --
 HHPPMOJD_00077 | ptsI | Phosphoenolpyruvate-protein phosphotransferase
 HHPPMOJD_00259 | rplL | 50S ribosomal protein L7/L12
 HHPPMOJD_00260 | rplJ | 50S ribosomal protein L10
-**HHPPMOJD_00458 |   | hypothetical protein**
+HHPPMOJD_00458 |   | hypothetical protein
 HHPPMOJD_00624 | rpoB | DNA-directed RNA polymerase subunit beta
 HHPPMOJD_00727 | fus | Elongation factor G
 HHPPMOJD_00728 | tuf_1 | Elongation factor Tu
@@ -293,7 +293,7 @@ HHPPMOJD_01762 | eno | Enolase
 HHPPMOJD_02146 | argS | Arginine--tRNA ligase
 HHPPMOJD_02367 | pbp | Beta-lactam-inducible penicillin-binding protein
 HHPPMOJD_02620 | purL | Phosphoribosylformylglycinamidine synthase subunit PurL
-**HHPPMOJD_02990 |   | hypothetical protein**
+HHPPMOJD_02990 |   | hypothetical protein
 
 
 
