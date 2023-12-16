@@ -4,4 +4,6 @@ The aim of the project
 • Identify genes that contribute to growth of E. faecium in human serum 
  > Transcriptome profiling (RNA-seq)
  > transposon mutant library sequencing approach (Tn-seq)
+
+
 • Differential expression analysis between rich medium and heat-inactivated serum
