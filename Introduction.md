@@ -3,6 +3,7 @@ Enterococci are mutualistic of the gastrointestinal tract of humans and animals.
 The aim of the project 
 • Identify genes that contribute to growth of E. faecium in human serum 
  > Transcriptome profiling (RNA-seq)
+
  > transposon mutant library sequencing approach (Tn-seq)
 
 
